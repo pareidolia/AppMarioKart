@@ -1,0 +1,247 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+html{
+    width: auto;
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(180deg, #ffcc00 0%, #ff5733 100%);
+    font-family: 'Press Start 2P', sans-serif;
+    color: #222;
+    padding-bottom: 50px;
+    height: 100%;
+    margin: 0;
+}
+
+/* ---- NAVBAR ---- */
+.navbar {
+    border-bottom: 4px solid #ffcc00;
+    background: #1a1a1a !important;
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+    color: #ffcc00 !important;
+}
+
+.navbar-nav .nav-link {
+    color: #fff !important;
+    transition: 0.2s ease;
+    margin-right: 10px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffcc00 !important;
+}
+
+.navbar img {
+    height: 50px;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-top: 40px;
+    color: #ff0000;
+    text-shadow: 3px 3px #000;
+}
+
+.container{
+    position: relative;
+}
+
+.container h1 {
+    font-family: 'Press Start 2P', sans-serif;
+}
+
+.container h3{
+    display: flex;
+    justify-content: center;
+}
+
+.lakitu {
+position: absolute;
+top: 10px;
+right: 10px; 
+z-index: 10; 
+}
+
+.lakitu img{
+background: transparent;
+height: 100px;
+display: block;
+}
+
+.description {
+    position: relative;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    z-index: 1;
+}
+
+.authentification {
+    position: relative;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    z-index: 1;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.authentifier {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.authentifier label {
+    font-size: 0.8rem;
+}
+
+.authentifier input[type="text"],
+.authentifier input[type="password"] {
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+.creation {
+    position: relative;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 15px 25px;
+    margin-top: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    font-size: 0.95rem;
+    line-height: 1.4;       
+    z-index: 1;
+    max-width: 1000px;      
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.creer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;   
+    gap: 15px 25px;
+}
+
+.creer label {
+    font-size: 0.85rem;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.creer input[type="text"],
+.creer input[type="file"],
+.creer select {
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#principal {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 10%;
+}
+
+#principal table {
+    max-width: 225px;
+}
+
+#principalDetail img{
+    height: 128px;
+}
+
+.error img{
+    height: 300px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.container,
+.container-fluid {
+    margin-top: 20px;
+}
+
+.card {
+    border: 3px solid #ffcc00;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.card-header {
+    background: #ff5733;
+    color: white;
+    font-size: 1rem;
+}
+
+.card-body {
+    background: #fff8e6;
+}
+
+/* Tables */
+table {
+    background: #fff;
+    border: 2px solid #ffcc00;
+}
+.table img{
+    height: 60px;
+}
+
+thead {
+    background: #ff5733;
+    color: white;
+}   
+
+tbody tr:hover {
+    background: #ffe28c;
+}
+
+input, select, textarea {
+    border: 2px solid #ffcc00 !important;
+    border-radius: 6px !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #ff5733 !important;
+    box-shadow: 0 0 5px #ff5733 !important;
+}
+
+button, .btn {
+    background: #ffcc00 !important;
+    border: 2px solid #ff5733 !important;
+    color: #1a1a1a !important;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+button:hover, .btn:hover {
+    background: #ff5733 !important;
+    color: #fff !important;
+}

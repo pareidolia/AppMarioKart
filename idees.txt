@@ -1,0 +1,9 @@
+Fichier comprenant les idées que je peux avoir concernant le projet actuel, j'agisserai ainsi pour tous mes futurs projets selon le langage :
+
+- Commenter le principal, ce dont j'avais du mal lors du dévloppement de mon projet
+- Ajouter tous les karts du jeu
+- Ajouter un kart personnalisé en fonction du personnage, mais kart unique et propre à chaque personnage (Exemple, Mario a son kart Mario, luigi le sien etc..)
+- Instaurer une API Rest et la tester avec Thunder Client, me familiariser avec l'extension VScode, et apprendre davantager comment mettre en place une API, comment l'utiliser
+l'utilité de cette dernière
+- Pouvoir faire en sorte de développer davantage le principe de cette application web MarioKart, en prenant compte tous les MarioKart (ou bien les principaux)
+- Faire en sorte de faire un leaderbord, un classement des personnages les plus META
