@@ -33,4 +33,4 @@
 ### 2. Clonage du projet
 Ouvrez votre terminal dans le répertoire de votre serveur local (ex: `C:\wamp64\www\` ou `XAMPP\htdocs\`) et clonez le dépôt :
 ```bash
-git clone [https://github.com/pareidolia/AppMarioKart.git](https://github.com/ton-pseudo/AppMarioKart.git)
+git clone [https://github.com/pareidolia/AppMarioKart.git](https://github.com/pareidolia/AppMarioKart.git)
